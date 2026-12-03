@@ -1,0 +1,10 @@
+- name: Upload website to S3
+  hosts: localhost
+  connection: local
+  tasks:
+    - name: Upload index.html
+      amazon.aws.s3_object:
+        bucket: minhaj-day16-site-4821
+        object: index.html
+        src: index.html
+        mode: put
